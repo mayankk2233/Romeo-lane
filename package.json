@@ -1,0 +1,39 @@
+{
+  "name": "romeo-lane-meerut",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Premium landing page for Romeo Lane, an upscale fine dining restaurant in Meerut offering chef-crafted cuisine and curated ambiance",
+  "author": "Romeo Lane Team",
+  "license": "MIT",
+  "keywords": [
+    "restaurant",
+    "fine-dining",
+    "meerut",
+    "landing-page",
+    "react",
+    "typescript",
+    "vite"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/RomeoLane-main.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.554.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
